@@ -1,0 +1,11 @@
+source("R/policy.R")
+
+signal_case_1 <- list(demand=63, capacity=82, latency=16, risk=12, weight=10)
+stopifnot(score_signal(signal_case_1) == 120)
+stopifnot(classify_signal(signal_case_1) == "review")
+signal_case_2 <- list(demand=83, capacity=107, latency=26, risk=7, weight=5)
+stopifnot(score_signal(signal_case_2) == 150)
+stopifnot(classify_signal(signal_case_2) == "review")
+signal_case_3 <- list(demand=84, capacity=74, latency=21, risk=25, weight=12)
+stopifnot(score_signal(signal_case_3) == 55)
+stopifnot(classify_signal(signal_case_3) == "review")

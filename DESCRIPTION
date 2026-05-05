@@ -1,0 +1,6 @@
+Package: IonSysIoField
+Type: Package
+Title: IonSysIoField
+Version: 0.1.0
+License: MIT
+Description: Build an R toolkit that studies io behavior through log and snapshot fixtures, with replay consistency checks and single-node deterministic mode.
