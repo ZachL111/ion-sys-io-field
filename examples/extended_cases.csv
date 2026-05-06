@@ -1,0 +1,7 @@
+name,demand,capacity,latency,risk,weight,score,decision,reason
+baseline,66,87,19,15,6,74,review,systems programming baseline scenario exercises the review path for bounded failure handling
+pressure,81,70,30,21,9,19,review,systems programming pressure scenario exercises the review path for bounded failure handling
+surge,101,96,18,14,11,194,accept,systems programming surge scenario keeps the local fixture within the modeled acceptance band
+degraded,70,56,33,24,8,-56,review,systems programming degraded scenario exercises the review path for bounded failure handling
+recovery,93,105,16,10,9,211,accept,systems programming recovery scenario keeps the local fixture within the modeled acceptance band
+boundary,80,80,21,17,9,91,review,systems programming boundary scenario exercises the review path for bounded failure handling
