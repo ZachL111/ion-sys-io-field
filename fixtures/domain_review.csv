@@ -1,0 +1,6 @@
+name,focus,signal,slack,drag,confidence,score,lane
+baseline,allocation pressure,56,50,14,91,211,ship
+stress,dirty state,55,28,26,94,154,ship
+edge,guard slack,62,24,32,94,146,ship
+recovery,layout drift,66,50,18,82,210,ship
+stale,allocation pressure,79,32,16,66,208,ship
